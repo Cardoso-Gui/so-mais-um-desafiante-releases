@@ -1,6 +1,11 @@
 [
   {
     "data": "2026-12-02",
+    "titulo": "Tutorial para quem está começando",
+    "texto": "Na primeira run, o jogo explica a história, como lutar, os tipos de cartas e os status, cada coisa na hora em que ela aparece. Já jogou? Dá para rever em Opções → Rever tutorial."
+  },
+  {
+    "data": "2026-12-02",
     "titulo": "Conquistas chegaram",
     "texto": "São 23 conquistas para desbloquear, 5 delas secretas. Um aviso aparece no canto da tela na hora em que você ganha, e o menu Conquistas mostra todas, com a data de cada uma."
   },
