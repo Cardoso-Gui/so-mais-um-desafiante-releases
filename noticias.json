@@ -1,27 +1,47 @@
 [
   {
     "data": "2026-12-02",
-    "titulo": "Tutorial para quem está começando",
-    "texto": "Na primeira run, o jogo explica a história, como lutar, os tipos de cartas e os status, cada coisa na hora em que ela aparece. Já jogou? Dá para rever em Opções → Rever tutorial."
+    "titulo": { "en": "Pre-Alpha 0.0.1: three languages and a story cutscene", "pt": "Pré Alpha 0.0.1: três idiomas e a história em cutscene", "es": "Pre-Alfa 0.0.1: tres idiomas y la historia en cinemática" },
+    "texto": {
+      "en": "The game now speaks English, Portuguese and Spanish (choose it in the launcher or in Options). The story of Nordrava is told in a new opening cutscene, and the version numbering starts over at 0.0.1 Pre-Alpha.",
+      "pt": "O jogo agora fala inglês, português e espanhol (escolha no launcher ou nas Opções). A história de Nordrava é contada numa cutscene nova na abertura, e a numeração das versões recomeça em 0.0.1 Pré Alpha.",
+      "es": "El juego ahora está en inglés, portugués y español (elígelo en el launcher o en Opciones). La historia de Nordrava se cuenta en una nueva cinemática de apertura, y la numeración de versiones vuelve a empezar en 0.0.1 Pre-Alfa."
+    }
   },
   {
     "data": "2026-12-02",
-    "titulo": "Conquistas chegaram",
-    "texto": "São 23 conquistas para desbloquear, 5 delas secretas. Um aviso aparece no canto da tela na hora em que você ganha, e o menu Conquistas mostra todas, com a data de cada uma."
+    "titulo": { "en": "A tutorial for newcomers", "pt": "Tutorial para quem está começando", "es": "Un tutorial para quien empieza" },
+    "texto": {
+      "en": "On your first run, the game explains how to fight, the card types and the statuses, each one when it first shows up. Already played? Replay it in Options → Replay tutorial.",
+      "pt": "Na primeira run, o jogo explica como lutar, os tipos de cartas e os status, cada coisa na hora em que ela aparece. Já jogou? Dá para rever em Opções → Rever tutorial.",
+      "es": "En tu primera partida, el juego explica cómo luchar, los tipos de cartas y los estados, cada cosa cuando aparece. ¿Ya jugaste? Repítelo en Opciones → Repetir tutorial."
+    }
   },
   {
     "data": "2026-12-02",
-    "titulo": "Escolha a aparência do seu desafiante",
-    "texto": "No menu Desafiante, fixe a aparência em Físico, Mágico ou Misto, ou deixe seguir o foco da run. A versão Mágica ganhou arte nova."
+    "titulo": { "en": "Achievements are here", "pt": "Conquistas chegaram", "es": "Llegaron los logros" },
+    "texto": {
+      "en": "There are 23 achievements to unlock, 5 of them secret. A notice pops up in the corner the moment you earn one, and the Achievements menu shows them all, with the date of each.",
+      "pt": "São 23 conquistas para desbloquear, 5 delas secretas. Um aviso aparece no canto da tela na hora em que você ganha, e o menu Conquistas mostra todas, com a data de cada uma.",
+      "es": "Hay 23 logros para desbloquear, 5 de ellos secretos. Un aviso aparece en la esquina en cuanto consigues uno, y el menú Logros los muestra todos, con la fecha de cada uno."
+    }
   },
   {
     "data": "2026-12-02",
-    "titulo": "Menu principal renovado",
-    "texto": "Novo visual, com Continuar mostrando onde você parou e uma tela de Opções: tela cheia, turno do inimigo mais rápido e confirmação ao encerrar o turno com energia sobrando."
+    "titulo": { "en": "Choose your challenger's look", "pt": "Escolha a aparência do seu desafiante", "es": "Elige la apariencia de tu desafiante" },
+    "texto": {
+      "en": "In the Challenger menu, lock the look to Physical, Magical or Mixed, or let it follow the run's focus. The Magical version got new art.",
+      "pt": "No menu Desafiante, fixe a aparência em Físico, Mágico ou Misto, ou deixe seguir o foco da run. A versão Mágica ganhou arte nova.",
+      "es": "En el menú Desafiante, fija la apariencia en Físico, Mágico o Mixto, o deja que siga el enfoque de la partida. La versión Mágica tiene arte nuevo."
+    }
   },
   {
     "data": "2026-12-01",
-    "titulo": "O Ato 1 está completo",
-    "texto": "Vinte salas na Fortaleza da Ruína, loja, acampamento, mistérios e, no fim, Meldric ou Ysolde à sua espera. Boa sorte, desafiante."
+    "titulo": { "en": "Act 1 is complete", "pt": "O Ato 1 está completo", "es": "El Acto 1 está completo" },
+    "texto": {
+      "en": "Twenty rooms in the Fortress of Ruin, a shop, a camp, mysteries and, at the end, Meldric or Ysolde waiting for you. Good luck, challenger.",
+      "pt": "Vinte salas na Fortaleza da Ruína, loja, acampamento, mistérios e, no fim, Meldric ou Ysolde à sua espera. Boa sorte, desafiante.",
+      "es": "Veinte salas en la Fortaleza de la Ruina, tienda, campamento, misterios y, al final, Meldric o Ysolde esperándote. Buena suerte, desafiante."
+    }
   }
 ]
