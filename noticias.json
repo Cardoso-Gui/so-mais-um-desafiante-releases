@@ -2,6 +2,19 @@
   {
     "data": "2026-12-02",
     "titulo": {
+      "en": "A fairer, tougher climb",
+      "pt": "Uma subida mais dura e mais justa",
+      "es": "Una subida más dura y más justa"
+    },
+    "texto": {
+      "en": "Enemies now grow stronger the deeper you go, so the end of the act is no stroll. Enemy groups and elites are more even, Mage cards got stronger, and Meldric and Ysolde both have 185 health. Resting heals 25%, and relics are cheaper.",
+      "pt": "Os inimigos agora ficam mais fortes conforme você avança, então o fim do ato não é passeio. Os grupos e os elites ficaram mais parelhos, as cartas de mago ficaram mais fortes, e Meldric e Ysolde têm 185 de vida cada. O descanso cura 25%, e as relíquias ficaram mais baratas.",
+      "es": "Los enemigos ahora se vuelven más fuertes a medida que avanzas, así que el final del acto no es un paseo. Los grupos y los élites están más parejos, las cartas de mago son más fuertes, y Meldric e Ysolde tienen 185 de vida cada uno. Descansar cura un 25% y las reliquias son más baratas."
+    }
+  },
+  {
+    "data": "2026-12-02",
+    "titulo": {
       "en": "The fortress fights back",
       "pt": "A fortaleza ficou mais perigosa",
       "es": "La fortaleza se defiende"
