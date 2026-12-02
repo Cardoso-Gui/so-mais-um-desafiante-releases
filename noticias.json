@@ -1,5 +1,18 @@
 [
   {
+    "data": "2026-12-03",
+    "titulo": {
+      "en": "Act 2 is here: down into the catacombs",
+      "pt": "Chegou o ato 2: desça às catacumbas",
+      "es": "Llega el Acto 2: baja a las catacumbas"
+    },
+    "texto": {
+      "en": "Beat the Act 1 boss and the stairs open beneath the thrones. Act 2 brings 20 new rooms, new scenes, eight new enemies and the other half of the cursed couple as its boss. You heal half your health on the way down.",
+      "pt": "Vença o chefe do ato 1 e a escada se abre embaixo dos tronos. O ato 2 traz 20 salas novas, cenários novos, oito inimigos novos e o outro membro do casal amaldiçoado como chefe. Você cura metade da vida na descida.",
+      "es": "Vence al jefe del Acto 1 y la escalera se abre bajo los tronos. El Acto 2 trae 20 salas nuevas, escenarios nuevos, ocho enemigos nuevos y la otra mitad de la pareja maldita como jefe. Curas la mitad de tu vida al bajar."
+    }
+  },
+  {
     "data": "2026-12-02",
     "titulo": {
       "en": "A fairer, tougher climb",
