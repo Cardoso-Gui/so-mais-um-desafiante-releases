@@ -2,6 +2,19 @@
   {
     "data": "2026-12-02",
     "titulo": {
+      "en": "Shop and camp fixes",
+      "pt": "Ajustes na loja e no acampamento",
+      "es": "Ajustes en la tienda y el campamento"
+    },
+    "texto": {
+      "en": "Cards now stay on the shop shelf after you buy them: buy as many copies as your gold allows. Cards you can't afford are greyed out. At the camp, you now really choose one option: rest or upgrade a card.",
+      "pt": "As cartas agora continuam na prateleira da loja depois da compra: compre quantas cópias o seu ouro permitir. Cartas que o ouro não paga ficam apagadas. No acampamento, agora você escolhe mesmo uma opção só: descansar ou melhorar uma carta.",
+      "es": "Las cartas ahora se quedan en el estante de la tienda después de comprarlas: compra tantas copias como tu oro permita. Las cartas que no puedes pagar aparecen apagadas. En el campamento, ahora eliges de verdad una sola opción: descansar o mejorar una carta."
+    }
+  },
+  {
+    "data": "2026-12-02",
+    "titulo": {
       "en": "The story is now narrated",
       "pt": "A história agora é narrada",
       "es": "La historia ahora tiene narración"
