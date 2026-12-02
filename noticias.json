@@ -2,6 +2,19 @@
   {
     "data": "2026-12-02",
     "titulo": {
+      "en": "The story is now narrated",
+      "pt": "A história agora é narrada",
+      "es": "La historia ahora tiene narración"
+    },
+    "texto": {
+      "en": "A narrator reads the opening cutscene in English, Portuguese or Spanish. Pick the voice language in Options → Sound — it can differ from the text language — or turn the voice off. The voice has its own volume slider.",
+      "pt": "Um narrador lê a cutscene da abertura em inglês, português ou espanhol. Escolha o idioma da voz em Opções → Som — pode ser diferente do idioma do texto — ou desligue a voz. A voz tem um volume só dela.",
+      "es": "Un narrador lee la cinemática de apertura en inglés, portugués o español. Elige el idioma de la voz en Opciones → Sonido (puede ser distinto del idioma del texto) o desactiva la voz. La voz tiene su propio volumen."
+    }
+  },
+  {
+    "data": "2026-12-02",
+    "titulo": {
       "en": "The fortress now has sound",
       "pt": "A fortaleza agora tem som",
       "es": "La fortaleza ahora tiene sonido"
