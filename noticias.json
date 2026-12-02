@@ -2,6 +2,19 @@
   {
     "data": "2026-12-02",
     "titulo": {
+      "en": "The fortress fights back",
+      "pt": "A fortaleza ficou mais perigosa",
+      "es": "La fortaleza se defiende"
+    },
+    "texto": {
+      "en": "Enemies are tougher: regular foes have more health and hit harder, and elites too. Meldric and Ysolde are now evenly matched, so neither boss is the easy one. Plan your fights and your rests.",
+      "pt": "Os inimigos ficaram mais fortes: os comuns têm mais vida e batem mais forte, e os elites também. Meldric e Ysolde agora têm força equivalente, então nenhum chefe é o fácil. Planeje as lutas e os descansos.",
+      "es": "Los enemigos son más duros: los comunes tienen más vida y golpean más fuerte, y los élites también. Meldric e Ysolde ahora tienen fuerza equivalente, así que ningún jefe es el fácil. Planea tus combates y tus descansos."
+    }
+  },
+  {
+    "data": "2026-12-02",
+    "titulo": {
       "en": "Shop and camp fixes",
       "pt": "Ajustes na loja e no acampamento",
       "es": "Ajustes en la tienda y el campamento"
